@@ -34,21 +34,21 @@
               "confirmBeforeExecute": false,
               "pluginType": "DB",
               "jsonPathKeys": [
-                " appsmith.store.filtroRapido || \"TODOS\" ",
-                " !inp_experto_prospecto.text ",
-                " inp_duracion.text ",
-                " !inp_nombre_auditor.text ",
-                " inp_id_llamada.text ",
-                " inp_nombre_auditor.text ",
-                " inp_actividad.text ",
-                " inp_transcripcion.text ",
-                " inp_experto_prospecto.text ",
                 " !inp_actividad.text ",
-                " !inp_id_llamada.text ",
                 " !inp_campana.text ",
                 " !inp_duracion.text ",
+                " !inp_experto_prospecto.text ",
+                " !inp_id_llamada.text ",
+                " !inp_nombre_auditor.text ",
                 " !inp_transcripcion.text ",
-                " inp_campana.text "
+                " appsmith.store.filtroRapido || \"TODOS\" ",
+                " inp_actividad.text ",
+                " inp_campana.text ",
+                " inp_duracion.text ",
+                " inp_experto_prospecto.text ",
+                " inp_id_llamada.text ",
+                " inp_nombre_auditor.text ",
+                " inp_transcripcion.text "
               ],
               "timeoutInMillisecond": 10000
             }
