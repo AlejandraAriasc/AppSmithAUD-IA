@@ -1,0 +1,3 @@
+UPDATE cuestionario
+SET "CalificacionAuditor" = {{this.params.valor}}
+WHERE "GUID" = {{appsmith.store.idAuditoria}};

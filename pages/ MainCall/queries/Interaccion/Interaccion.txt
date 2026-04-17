@@ -1,0 +1,82 @@
+SELECT
+  title AS id_llamada,
+  id_interaccion AS id_registro,
+  nombre_experto_api,
+  nombre_prospecto,
+  des_actividad_llamada,
+  campana,
+  estado,
+  duracion_seconds,
+  fecha,
+  created_at,
+  nombre_auditor,
+  friccion,
+  auditoria_humana,
+  transcripcion,
+  resumen_interaccion
+FROM public.interacciones
+WHERE
+(
+	'{{ appsmith.store.filtroRapido || "TODOS" }}' = 'TODOS'
+	OR (
+		'{{ appsmith.store.filtroRapido || "TODOS" }}' = 'CON_FRICCION'
+		AND friccion IS NOT NULL
+		AND btrim(friccion) <> ''
+	)
+	OR (
+		'{{ appsmith.store.filtroRapido || "TODOS" }}' = 'SIN_FRICCION'
+		AND (friccion IS NULL OR btrim(friccion) = '')
+	)
+	OR (
+		'{{ appsmith.store.filtroRapido || "TODOS" }}' = 'CONFIRMADA'
+		AND lower(coalesce(estado, '')) = 'confirmada'
+	)
+	OR (
+		'{{ appsmith.store.filtroRapido || "TODOS" }}' = 'POR_CONFIRMAR'
+		AND lower(coalesce(estado, '')) = 'por confirmar'
+	)
+	OR (
+		'{{ appsmith.store.filtroRapido || "TODOS" }}' = 'AUDITADA'
+		AND auditoria_humana = true
+	)
+)
+
+AND (
+	{{ !inp_experto_prospecto.text }} 
+	OR lower(nombre_experto_api) LIKE lower('%{{ inp_experto_prospecto.text }}%')
+	OR lower(nombre_prospecto) LIKE lower('%{{ inp_experto_prospecto.text }}%')
+)
+
+AND (
+	{{ !inp_duracion.text }} 
+	OR duracion_seconds::text LIKE '%{{ inp_duracion.text }}%'
+)
+
+
+AND (
+	{{ !inp_transcripcion.text }} 
+	OR lower(transcripcion) LIKE lower('%{{ inp_transcripcion.text }}%')
+)
+
+AND (
+	{{ !inp_actividad.text }} 
+	OR lower(des_actividad_llamada) LIKE lower('%{{ inp_actividad.text }}%')
+)
+
+AND (
+	{{ !inp_id_llamada.text }} 
+	OR title::text ILIKE '%{{ inp_id_llamada.text }}%'
+)
+
+AND (
+	{{ !inp_campana.text }} 
+	OR lower(campana) LIKE lower('%{{ inp_campana.text }}%')
+)
+
+AND (
+	{{ !inp_nombre_auditor.text }} 
+	OR lower(nombre_auditor) LIKE lower('%{{ inp_nombre_auditor.text }}%')
+)
+
+ORDER BY fecha DESC NULLS LAST
+LIMIT 50;

@@ -1,0 +1,3 @@
+SELECT "Atributo", "EvidenciaIA", "GUID","CalificacionIA", "PuntosObtenidos"
+FROM cuestionario
+LIMIT 1;

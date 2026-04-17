@@ -1,0 +1,10 @@
+SELECT 
+  transcripcion,
+  resumen_interaccion,
+  datos_programa,
+  evidencia_transcripcion,
+  evidencia_av
+FROM interacciones
+WHERE 
+  '{{input_buscar.text}}' != ''
+  AND LOWER(transcripcion) LIKE LOWER('%{{input_buscar.text}}%')

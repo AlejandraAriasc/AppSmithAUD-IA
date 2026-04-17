@@ -1,0 +1,3 @@
+SELECT areadestacada, areamejorar, comentariosadicionales
+FROM auditorias
+LIMIT 1;

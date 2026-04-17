@@ -1,0 +1,4 @@
+SELECT 
+ transcripcion, resumen_interaccion, datos_programa, evidencia_transcripcion, evidencia_av
+FROM interacciones
+LIMIT 1;

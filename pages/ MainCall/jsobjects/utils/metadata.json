@@ -1,0 +1,15 @@
+{
+  "unpublishedCollection": {
+    "name": "utils",
+    "pageId": " MainCall",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "actions": [],
+    "archivedActions": [],
+    "variables": [],
+    "userPermissions": []
+  },
+  "id": " MainCall_utils",
+  "deleted": false,
+  "gitSyncId": "69b0987b5df38b34139a8536_69d522dd68e38b4a49fd5363"
+}

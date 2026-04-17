@@ -1,0 +1,71 @@
+{
+  "unpublishedPage": {
+    "name": " MainCall",
+    "slug": "maincall",
+    "layouts": [
+      {
+        "viewMode": false,
+        "dsl": {
+          "widgetName": "MainContainer",
+          "backgroundColor": "none",
+          "rightColumn": 4896,
+          "snapColumns": 64,
+          "detachFromLayout": true,
+          "widgetId": "0",
+          "topRow": 0,
+          "bottomRow": 1360,
+          "containerStyle": "none",
+          "snapRows": 124,
+          "parentRowSpace": 1,
+          "type": "CANVAS_WIDGET",
+          "canExtend": true,
+          "version": 87,
+          "minHeight": 1292,
+          "dynamicTriggerPathList": [],
+          "parentColumnSpace": 1,
+          "dynamicBindingPathList": [],
+          "leftColumn": 0
+        },
+        "layoutOnLoadActions": [
+          [
+            {
+              "id": " MainCall_Interaccion",
+              "name": "Interaccion",
+              "confirmBeforeExecute": false,
+              "pluginType": "DB",
+              "jsonPathKeys": [
+                " appsmith.store.filtroRapido || \"TODOS\" ",
+                " !inp_experto_prospecto.text ",
+                " inp_duracion.text ",
+                " !inp_nombre_auditor.text ",
+                " inp_id_llamada.text ",
+                " inp_nombre_auditor.text ",
+                " inp_actividad.text ",
+                " inp_transcripcion.text ",
+                " inp_experto_prospecto.text ",
+                " !inp_actividad.text ",
+                " !inp_id_llamada.text ",
+                " !inp_campana.text ",
+                " !inp_duracion.text ",
+                " !inp_transcripcion.text ",
+                " inp_campana.text "
+              ],
+              "timeoutInMillisecond": 10000
+            }
+          ]
+        ],
+        "layoutOnLoadActionErrors": [],
+        "validOnPageLoadActions": true,
+        "id": " MainCall",
+        "deleted": false,
+        "policies": [],
+        "userPermissions": []
+      }
+    ],
+    "userPermissions": [],
+    "policies": [],
+    "isHidden": false
+  },
+  "deleted": false,
+  "gitSyncId": "69b0987b5df38b34139a8536_69b0987b5df38b34139a8538"
+}

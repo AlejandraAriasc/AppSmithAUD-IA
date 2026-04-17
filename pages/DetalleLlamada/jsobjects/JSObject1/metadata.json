@@ -1,0 +1,15 @@
+{
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "DetalleLlamada",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "actions": [],
+    "archivedActions": [],
+    "variables": [],
+    "userPermissions": []
+  },
+  "id": "DetalleLlamada_JSObject1",
+  "deleted": false,
+  "gitSyncId": "69b0987b5df38b34139a8536_69cf102ad42d1f0179e81e9e"
+}

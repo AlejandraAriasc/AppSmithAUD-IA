@@ -1,0 +1,16 @@
+SELECT 
+  "GUID",
+  "Title",
+  "Grupo",
+  "Atributo",
+  "CalificacionIA",
+  "PuntosObtenidos",
+  "EvidenciaIA",
+  "CalificacionAuditor",
+  "CalibracionAuditor"
+FROM public.cuestionario
+WHERE "idIteraccionLookup" = '{{ appsmith.store.idSeleccionado }}'
+
+ORDER BY "Grupo", "Atributo";
+
+

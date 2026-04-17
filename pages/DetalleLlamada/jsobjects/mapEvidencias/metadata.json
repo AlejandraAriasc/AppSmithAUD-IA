@@ -1,0 +1,15 @@
+{
+  "unpublishedCollection": {
+    "name": "mapEvidencias",
+    "pageId": "DetalleLlamada",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "actions": [],
+    "archivedActions": [],
+    "variables": [],
+    "userPermissions": []
+  },
+  "id": "DetalleLlamada_mapEvidencias",
+  "deleted": false,
+  "gitSyncId": "69b0987b5df38b34139a8536_69d4e67a68e38b4a49fd5313"
+}
